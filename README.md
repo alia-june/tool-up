@@ -26,10 +26,11 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 | Explore data, lexical, mathematics, and numerical interfaces | [Research tool collections](CATALOG.md#research-tool-collections) |
 | Delegate supported arithmetic or logic research | [Computation and logic](CATALOG.md#computation-and-logic) |
 | Evaluate workspace storage or document services | [Storage and document services](CATALOG.md#storage-and-document-services) |
+| Review draft storage descriptors and locked architecture contracts | [Schemas and architecture references](CATALOG.md#schemas-and-architecture-references) |
 
 ## Current coverage
 
-The catalog contains twenty-one entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and twenty selected capability records across four reviewed batches. Eight task-oriented sections organize the selection. Collection and component entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
+The catalog contains twenty-six entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and twenty-five selected capability records across five reviewed batches. Nine task-oriented sections organize the selection. Collection, component, and source/package entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
 
 This catalog is separate from the [account machine interface](https://github.com/alia-june/this-repository-machine-interface). The interface remains the source for its own orientation and request-admission records. Catalog entries point to instructions; they do not grant execution authority or establish runtime readiness.
 
