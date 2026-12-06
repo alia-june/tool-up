@@ -18,15 +18,16 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 
 | Your task | Catalog section |
 |---|---|
-| Orient a repository request | [Orientation and interfaces](CATALOG.md#orientation-and-interfaces) |
+| Orient a request or find a JSON/program or authoring interface | [Orientation and interfaces](CATALOG.md#orientation-and-interfaces) |
 | Process images or prepare an image request | [Image tools and adapters](CATALOG.md#image-tools-and-adapters) |
-| Inspect text or construct source from a declared bundle | [Text and code tools](CATALOG.md#text-and-code-tools) |
+| Inspect text, interpretations, or declared code construction | [Text and code tools](CATALOG.md#text-and-code-tools) |
 | Inspect, copy, verify, or decode supplied data | [Data and evidence tools](CATALOG.md#data-and-evidence-tools) |
+| Review tool-specific instrumentation or service/glue declarations | [Tool instrumentation and composition](CATALOG.md#tool-instrumentation-and-composition) |
 | Explore data, lexical, mathematics, and numerical interfaces | [Research tool collections](CATALOG.md#research-tool-collections) |
 
 ## Current coverage
 
-The catalog contains eleven entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and ten selected capability records across two reviewed batches. The selection includes tools, research collections, and adapters; Workspace Evidence Tools has two individually indexed components. Collection and component entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
+The catalog contains sixteen entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and fifteen selected capability records across three reviewed batches. Six task-oriented sections organize the selection. Collection and component entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
 
 This catalog is separate from the [account machine interface](https://github.com/alia-june/this-repository-machine-interface). The interface remains the source for its own orientation and request-admission records. Catalog entries point to instructions; they do not grant execution authority or establish runtime readiness.
 
