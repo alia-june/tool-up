@@ -4,7 +4,7 @@
   "repository": "alia-june/tool-up",
   "emphasis": "tools",
   "description": "Account-specific capability catalog emphasizing tools, with room for other capabilities.",
-  "coverage": "Eleven entries: the account machine interface and ten selected capability records across two reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "Sixteen entries: the account machine interface and fifteen selected capability records across three reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -438,6 +438,200 @@
         "date": "2026-12-06",
         "revision": "1b8bee004216936fcadf46d73245b34ca99fad1e",
         "scope": "Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review."
+      }
+    },
+    {
+      "id": "alia-june.universal-program-wrapper",
+      "name": "Universal Program Wrapper 0.1.1",
+      "owner": "alia-june",
+      "categories": [
+        "interfaces",
+        "adapters",
+        "tools"
+      ],
+      "purpose": "Expose explicitly declared program operations through JSON discovery, input checks, configured adapter invocation, and structured outcomes.",
+      "when_to_use": [
+        "When a caller needs a common JSON boundary around a reviewed CLI program or registered native handler."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/README.md",
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/PUBLICATION_NOTES.md",
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/REPAIR_VALIDATION.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/README.md",
+      "prerequisites": [
+        "Python 3.11+ standard library.",
+        "For legacy dispatch, configure the exact host-valid executable path and separately inspect and authorize the program."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Standalone 0.1.1 reference kit; protocol upw/0.1.",
+        "availability": "The repair report records 34 synthetic tests passing on Windows/CPython 3.14.3. No descendant-process containment, native-handler timeout/memory containment, or enforcement of declared side effects. Publication does not grant execution authority.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.scaffold-walker",
+      "name": "Scaffold Walker 0.8",
+      "owner": "alia-june",
+      "categories": [
+        "interfaces",
+        "tools"
+      ],
+      "purpose": "Edit and navigate a hierarchy with live Markdown projection and JSON import/export.",
+      "when_to_use": [
+        "When authoring a scaffold as editable text branches and leaves."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/scaffold-walker",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/scaffold-walker/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/scaffold-walker/README.md",
+      "prerequisites": [
+        "Download the versioned HTML and open it in a modern desktop browser.",
+        "Export JSON before moving the file, switching browsers, or clearing browser storage."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "0.8 standalone browser authoring prototype.",
+        "availability": "No installation, build, server, or external library is required. Not a shell interpreter or execution adapter. Browser-local autosave and session undo are not a durable revision history.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.semiotrace",
+      "name": "SemioTrace v0.2.4",
+      "owner": "alia-june",
+      "categories": [
+        "tools",
+        "adapters",
+        "reference_resources"
+      ],
+      "purpose": "Construct candidate interpretations of structured synthetic text while retaining provenance, alternatives, uncertainty, and optional post-interpretation lexical evidence.",
+      "when_to_use": [
+        "When inspecting bounded interpretation traces or caller-supplied lexical evidence without selecting meaning or dispatching action."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-Orchestration",
+        "revision": "7eb73a2b158fdcd95567de6b906617e453d0f261",
+        "url": "https://github.com/alia-june/xOSG-Orchestration/tree/7eb73a2b158fdcd95567de6b906617e453d0f261/semiotrace",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/semiotrace/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/semiotrace/README.md",
+      "prerequisites": [
+        "Python 3.10+ standard library.",
+        "Supply structured synthetic bearers; lexical envelopes are optional and applied after base interpretation."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v0.2.4 research prototype with optional lexical-evidence adapter.",
+        "availability": "No OCR, live lexical lookup, general document understanding, meaning selection, or execution authority. Twelve NFX diagnostic fixtures remain expected failures of the minimal interpreter; inherited green fixtures and lexical integration have separate scopes.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "7eb73a2b158fdcd95567de6b906617e453d0f261",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.tool-instrumentation",
+      "name": "How to Instrument a Tool",
+      "owner": "alia-june",
+      "categories": [
+        "flows",
+        "reference_resources"
+      ],
+      "purpose": "Inspect one actual tool and design narrowly fitted deterministic support for a named operational burden.",
+      "when_to_use": [
+        "When considering tool-specific instrumentation with visible authority, effects, evidence, and failure boundaries."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/README.md",
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/WORKSPACE_HOW_TO.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/README.md",
+      "prerequisites": [
+        "Read the linked living tooling workspace guide before choosing a tool.",
+        "Inspect the selected tool's source, interface, tests, schemas, and governing reports before design.",
+        "Propose and obtain approval for the smallest fitted controller before implementation."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Published tool-by-tool method with three Mill-controller worked examples.",
+        "availability": "Not a generic controller recipe or universal orchestrator. Examples cover creation, verification, and gate recording only; each later tool needs its own scope and validation.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.governed-microserver-transmigration",
+      "name": "Governed Microserver Transmigration",
+      "owner": "alia-june",
+      "categories": [
+        "tools",
+        "interfaces",
+        "reference_resources"
+      ],
+      "purpose": "Validate explicitly declared microserver and glue manifests through schema, graph, candidate policy preflight, and a separate-code semantic cross-check.",
+      "when_to_use": [
+        "When reviewing bounded service/glue declarations as research candidates."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration/README.md",
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration/docs/VERIFICATION.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration/README.md",
+      "prerequisites": [
+        "Python 3.10+ and jsonschema.",
+        "Governed Linux execution requires the documented x86-64 namespace facilities and permissions.",
+        "Windows native candidate evaluation requires separately configured isolated test resources and host verification."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "v0.5 source baseline; candidate-only validation, NOT_ADMITTED.",
+        "availability": "Public source is present in xOSG-prototype, while package documents retain pre-publication wording and runtime NOT_PUBLISHED labels. Public availability does not change candidate disposition. No native Windows containment evidence, automatic arbitrary-code transmigration, cryptographic IPC authentication, or deployment authority.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review."
       }
     }
   ]
