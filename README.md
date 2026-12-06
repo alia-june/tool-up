@@ -14,6 +14,16 @@ This public catalog emphasizes **tools** belonging to alia-june. It also has roo
 
 Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [Capability records](docs/CAPABILITY-RECORD.md) for the format.
 
+## Find a section
+
+| Your task | Catalog section |
+|---|---|
+| Orient a repository request | [Orientation and interfaces](CATALOG.md#orientation-and-interfaces) |
+| Process images or prepare an image request | [Image tools and adapters](CATALOG.md#image-tools-and-adapters) |
+| Inspect text or construct source from a declared bundle | [Text and code tools](CATALOG.md#text-and-code-tools) |
+| Inspect, copy, verify, or decode supplied data | [Data and evidence tools](CATALOG.md#data-and-evidence-tools) |
+| Explore data, lexical, mathematics, and numerical interfaces | [Research tool collections](CATALOG.md#research-tool-collections) |
+
 ## Current coverage
 
 The catalog contains eleven entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and ten selected capability records across two reviewed batches. The selection includes tools, research collections, and adapters; Workspace Evidence Tools has two individually indexed components. Collection and component entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
