@@ -4,7 +4,7 @@
   "repository": "alia-june/tool-up",
   "emphasis": "tools",
   "description": "Account-specific capability catalog emphasizing tools, with room for other capabilities.",
-  "coverage": "31 entries: the account machine interface and 30 selected capability records across six reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "34 entries: the account machine interface and 33 selected capability records from six initial batches and a targeted rendering review. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -1219,6 +1219,129 @@
         "date": "2026-12-06",
         "revision": "1b8bee004216936fcadf46d73245b34ca99fad1e",
         "scope": "Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.twin-lantern-cracked-crystal",
+      "name": "Twin Lantern — Cracked Crystal",
+      "owner": "alia-june",
+      "categories": [
+        "tools",
+        "plugins"
+      ],
+      "purpose": "Provide the default Twin Lanterns current-frame screen-space indirect-light build with its matching preset and diagnostic controls.",
+      "when_to_use": [
+        "When evaluating the current default bounded lighting effect and installation procedure."
+      ],
+      "source": {
+        "repository": "alia-june/Lunar-Flower",
+        "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+        "url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Cracked-Crystal",
+        "evidence": [
+          "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Cracked-Crystal/README.md",
+          "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Cracked-Crystal/VALIDATION.json"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/Cracked-Crystal/README.md",
+      "prerequisites": [
+        "Compatible ReShade installation, working depth configuration, and matching shader/include set.",
+        "Keep installed ReShade.fxh; replace the existing lunar_flower_spoke_lab folder rather than installing a duplicate.",
+        "Load the matching Cracked Crystal preset; existing saved presets retain their own values."
+      ],
+      "related_capabilities": [
+        "alia-june.twin-lanterns-api",
+        "alia-june.fog-light-guard-v2"
+      ],
+      "status": {
+        "source_stated": "Default preset 04 build; public identity of tested Spoke Lab 2 shader/settings.",
+        "availability": "Implements 3-to-2 stages, not the planned third stage; no temporal history or off-screen geometry recovery. FX parsing/SM5 HLSL generation passed, but native driver compilation, controlled GPU timing, and environment visual verification are not established. Owner preference is feedback, not controlled performance evidence.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+        "scope": "Pinned source guidance and relevant validation checked. Preset catalog methodology reviewed through a bounded opening sample, not a row-by-row audit. Historical checks and owner feedback remain source-reported. No binary download, installation, shader compile, GPU timing, or application execution performed."
+      }
+    },
+    {
+      "id": "alia-june.twin-lanterns-api",
+      "name": "Twin Lanterns API 0.1.0",
+      "owner": "alia-june",
+      "categories": [
+        "libraries",
+        "interfaces"
+      ],
+      "purpose": "Expose versioned ReShade FX include contracts for provider evidence, transport, reconstruction, and bounded SDR composition.",
+      "when_to_use": [
+        "When authoring a consuming effect around the registered Twin Lanterns shared API surface."
+      ],
+      "source": {
+        "repository": "alia-june/Lunar-Flower",
+        "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+        "url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/API/0.1.0",
+        "evidence": [
+          "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/API/0.1.0/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/Twin-Lanterns/API/0.1.0/README.md",
+      "prerequisites": [
+        "A consuming ReShade FX effect and installation-provided ReShade.fxh.",
+        "Preserve the eight-file shared include layout; inspect registered symbols and version boundaries.",
+        "Validate the consumer's depth configuration, graphics backend, and output contract."
+      ],
+      "related_capabilities": [
+        "alia-june.twin-lantern-cracked-crystal"
+      ],
+      "status": {
+        "source_stated": "Public pre-1.0 include package; structurally validated.",
+        "availability": "Installs no technique or preset. Shared source derives from Stable 1.4, not a claim to implement the complete current Cracked Crystal build. Experimental voxel extension is outside the shared stability contract. Downstream compile, game behavior, performance, and visual acceptance remain consumer checks.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+        "scope": "Pinned source guidance and relevant validation checked. Preset catalog methodology reviewed through a bounded opening sample, not a row-by-row audit. Historical checks and owner feedback remain source-reported. No binary download, installation, shader compile, GPU timing, or application execution performed."
+      }
+    },
+    {
+      "id": "alia-june.fog-light-guard-v2",
+      "name": "Fog / Light Guard V2",
+      "owner": "alia-june",
+      "categories": [
+        "tools",
+        "plugins",
+        "flows"
+      ],
+      "purpose": "Capture a same-frame color/coverage reference and restore guarded regions after selected intervening effects.",
+      "when_to_use": [
+        "When evaluating the documented Capture-to-effects-to-Restore protection workflow."
+      ],
+      "source": {
+        "repository": "alia-june/Lunar-Flower",
+        "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+        "url": "https://github.com/alia-june/Lunar-Flower/tree/2eb2d535727cb522f9cef7c4a307b9140fe199b4/development/fog-guard-v2",
+        "evidence": [
+          "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/development/fog-guard-v2/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/Lunar-Flower/blob/2eb2d535727cb522f9cef7c4a307b9140fe199b4/development/fog-guard-v2/README.md",
+      "prerequisites": [
+        "Compatible ReShade installation with Capture before protected effects and Restore after them.",
+        "Review saved preset settings, including Outside Shade zero, rather than assuming new defaults replace saved values.",
+        "Use the test ZIP or the patch only against its named Lazara package baseline; preserve ReShade.fxh."
+      ],
+      "related_capabilities": [
+        "alia-june.twin-lantern-cracked-crystal"
+      ],
+      "status": {
+        "source_stated": "Published test build with CPU shader-function and package evidence.",
+        "availability": "Adds GPU resources; GPU cost is unmeasured. CPU shim tests do not establish native ReShade compilation or reproduce game captures. Missing/stale/misordered capture preserves current RGB. Patch targets a specific Lazara package baseline, not arbitrary Lunar Flower source.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "2eb2d535727cb522f9cef7c4a307b9140fe199b4",
+        "scope": "Pinned source guidance and relevant validation checked. Preset catalog methodology reviewed through a bounded opening sample, not a row-by-row audit. Historical checks and owner feedback remain source-reported. No binary download, installation, shader compile, GPU timing, or application execution performed."
       }
     }
   ]
