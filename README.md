@@ -27,10 +27,11 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 | Delegate supported arithmetic or logic research | [Computation and logic](CATALOG.md#computation-and-logic) |
 | Evaluate workspace storage or document services | [Storage and document services](CATALOG.md#storage-and-document-services) |
 | Review draft storage descriptors and locked architecture contracts | [Schemas and architecture references](CATALOG.md#schemas-and-architecture-references) |
+| Select Lunar-Flower lighting, include APIs, or fog/light protection | [ReShade lighting and protection](CATALOG.md#reshade-lighting-and-protection) |
 
 ## Current coverage
 
-The catalog contains 31 entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and 30 selected capability records across six reviewed batches. Nine task-oriented sections organize the selection. Collection, component, and source/package entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
+The catalog contains 34 entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and 33 selected capability records from six initial batches and a targeted rendering review. Ten task-oriented sections organize the selection. Collection, component, and source/package entries can overlap, so entry totals are not counts of distinct implementations. This is a bounded selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
 
 This catalog is separate from the [account machine interface](https://github.com/alia-june/this-repository-machine-interface). The interface remains the source for its own orientation and request-admission records. Catalog entries point to instructions; they do not grant execution authority or establish runtime readiness.
 
