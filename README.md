@@ -16,7 +16,7 @@ Read [Using the catalog](docs/USING-THE-CATALOG.md) for practical guidance and [
 
 ## Current coverage
 
-The initial catalog contains one verified entry: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface). Other account capabilities and incoming sources have not yet been inventoried. Empty categories do not mean the account lacks those capabilities.
+The catalog contains six entries: [This Repository Machine Interface](https://github.com/alia-june/this-repository-machine-interface) and five selected capability packages. The additions cover image transformation, a Lattice request adapter, Code-Lexigraph, the NLP Offline Interpreter, and Recovery Data Tools. This is a bounded initial selection, not a complete account inventory. Incoming sources and automated intake remain deferred. Empty categories do not mean the account lacks those capabilities.
 
 This catalog is separate from the [account machine interface](https://github.com/alia-june/this-repository-machine-interface). The interface remains the source for its own orientation and request-admission records. Catalog entries point to instructions; they do not grant execution authority or establish runtime readiness.
 
