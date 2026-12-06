@@ -1,8 +1,8 @@
 # alia-june capability catalog
 
-Sixteen entries: the account machine interface and fifteen selected capability records across three reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+Twenty-one entries: the account machine interface and twenty selected capability records across four reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
-Emphasis: **tools**. Sections organize browsing by task; the category labels on each record describe its kinds and can overlap. Each record appears once. Read its status, prerequisites, and pinned source before dependent work.
+Emphasis: **tools**. Sections organize browsing by task; category labels describe kinds and can overlap. Each record appears once. Read status, prerequisites, and pinned sources before dependent work.
 
 ## Contents
 
@@ -26,8 +26,15 @@ Emphasis: **tools**. Sections organize browsing by task; the category labels on 
 - [Tool instrumentation and composition](#tool-instrumentation-and-composition)
   - [How to Instrument a Tool](#cap-alia-june-tool-instrumentation)
   - [Governed Microserver Transmigration](#cap-alia-june-governed-microserver-transmigration)
+  - [Mill Factory](#cap-alia-june-mill-factory)
 - [Research tool collections](#research-tool-collections)
   - [Tool Factory](#cap-alia-june-tool-factory)
+- [Computation and logic](#computation-and-logic)
+  - [MATH.SC-0 v0.8.0](#cap-alia-june-math-sc0)
+  - [Holoquary v1.3](#cap-alia-june-holoquary)
+- [Storage and document services](#storage-and-document-services)
+  - [Amorphous Durable AI Workspace / DWSK 0.1.1](#cap-alia-june-durable-workspace-kit)
+  - [Syn-Etabit Transformer — Textual](#cap-alia-june-syn-etabit-transformer-textual)
 - [Category definitions](#category-definitions)
 
 ## Orientation and interfaces
@@ -758,6 +765,54 @@ None recorded.
 
 [Back to contents](#contents)
 
+<a name="cap-alia-june-mill-factory"></a>
+
+### Mill Factory
+
+Create non-overwriting experimental batches, retain source and evidence, record gates, and check promotion conditions.
+
+**Identity:** alia-june.mill-factory  
+**Name:** Mill Factory  
+**Owner:** alia-june  
+**Categories:** tools, flows, templates
+
+**When to use**
+
+- When organizing a bounded experimental batch with separately retained source, candidate, validation, and decision evidence.
+
+**Prerequisites**
+
+- PowerShell 7 or newer.
+- Supply evidence for each non-pending gate and explicit approval evidence for promotion.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/mill-factory/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/mill-factory)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/mill-factory/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/mill-factory/VALIDATION.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Prototype / generated implementation candidate.
+- Availability: Ten recorded bounded controls qualify factory structure and decision behavior, not source truth, semantic correctness, or product fitness. No component license file is included.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
 ## Research tool collections
 
 <a name="cap-alia-june-tool-factory"></a>
@@ -805,6 +860,203 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 1b8bee004216936fcadf46d73245b34ca99fad1e
 - Scope: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+[Back to contents](#contents)
+
+## Computation and logic
+
+<a name="cap-alia-june-math-sc0"></a>
+
+### MATH.SC-0 v0.8.0
+
+Perform supported deterministic arithmetic, interval calculations, linear algebra, and numerical diagnostics through declared backends.
+
+**Identity:** alia-june.math-sc0  
+**Name:** MATH.SC-0 v0.8.0  
+**Owner:** alia-june  
+**Categories:** tools, libraries, interfaces
+
+**When to use**
+
+- When delegating a supported numerical operation to exact, interval, reference, or native computation.
+
+**Prerequisites**
+
+- Inspect the operation contract and select an available backend.
+- Python, JavaScript/Node.js, and optional C/C++ paths have distinct roles and dependencies.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/xosg-0-math-sc0/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/xosg-0-math-sc0)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/xosg-0-math-sc0/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/xosg-0-math-sc0/docs/hardening_and_walls.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.8.0 three-runtime numerical reference implementation.
+- Availability: Independent MPFR directed-rounding assurance and real accelerator qualification remain unresolved. Known contracted deterministic failures must not fall through to a guessed web/LLM answer. Numerical evidence is not operational authority.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-holoquary"></a>
+
+### Holoquary v1.3
+
+Explore bounded deterministic logic, typed numerical computation, explicit uncertainty, and small staged transactions.
+
+**Identity:** alia-june.holoquary  
+**Name:** Holoquary v1.3  
+**Owner:** alia-june  
+**Categories:** libraries, tools, reference_resources
+
+**When to use**
+
+- When inspecting the declared logic and state contracts in a host-tested research substrate.
+
+**Prerequisites**
+
+- C99-capable GCC or Clang and make for the documented host build.
+- Select the recovered original or reconstituted source deliberately; retain their separate identities and evidence.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/holoquary/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/holoquary)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/holoquary/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/holoquary/RECONSTITUTION.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v1.3 host-tested prototype; recovered original and November 8 reconstitution retained separately.
+- Availability: Recovered original and reconstruction are not claimed byte-equivalent. Their results do not certify each other. No general recursion, durable crash-safe transactions, physical bare-metal execution, or live UPTI transport is established.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+## Storage and document services
+
+<a name="cap-alia-june-durable-workspace-kit"></a>
+
+### Amorphous Durable AI Workspace / DWSK 0.1.1
+
+Store canonical records, verify transactional journals, publish checkpoints, and recover from agreeing eligible snapshot representations.
+
+**Identity:** alia-june.durable-workspace-kit  
+**Name:** Amorphous Durable AI Workspace / DWSK 0.1.1  
+**Owner:** alia-june  
+**Categories:** tools, libraries, flows
+
+**When to use**
+
+- When evaluating local evidence-bearing workspace storage and separately targeted recovery.
+
+**Prerequisites**
+
+- Python 3.11+; Windows/Python 3.14 is the recorded tested platform.
+- Keep databases and snapshots outside the source export and recover only into a fresh target.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/amorphous-durable-ai-workspace/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/amorphous-durable-ai-workspace)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/amorphous-durable-ai-workspace/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: DWSK 0.1.1 source with qualified R4 repairs; standard-library runtime.
+- Availability: Current source checks are separate from older installed-wheel evidence. Physical power-loss durability, hostile filesystem races, and external application coordination remain outside the claim. Retain failed/interrupted recovery targets for review.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-syn-etabit-transformer-textual"></a>
+
+### Syn-Etabit Transformer — Textual
+
+Provide a CPU document model and local compatibility service for transformations, receipts, rendering, and bounded Markdown/DOCX import and export.
+
+**Identity:** alia-june.syn-etabit-transformer-textual  
+**Name:** Syn-Etabit Transformer — Textual  
+**Owner:** alia-june  
+**Categories:** services, tools, adapters, reference_resources
+
+**When to use**
+
+- When studying reference-native document construction or evaluating the retained development service with known findings.
+
+**Prerequisites**
+
+- Compatibility distribution docstream-cpu, module docstream_cpu, version 0.2.0.dev4.
+- The prepared environment inherits bundled packages; standalone release packaging remains unfinished.
+- Read service contracts and harness findings before use; rendering has separate browser and font requirements.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/syn-etabit-transformer-textual/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/syn-etabit-transformer-textual)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/syn-etabit-transformer-textual/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/syn-etabit-transformer-textual/service/README.md)
+- Evidence 3: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/syn-etabit-transformer-textual/service/docs/HARNESS_FINDINGS.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Development/research capability; retained combined product harness outcome FAILED.
+- Availability: Rigid and bounded torture checks pass, but 24 fuzzy cases fail in three groups: CR/LF conversion fidelity, NUL DOCX error handling, and malformed-surrogate dictionary ingestion. Earlier green milestones do not close findings. No proven durable Etabit filesystem or automatic agent integration.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review.
 
 [Back to contents](#contents)
 
