@@ -1,6 +1,6 @@
 # alia-june capability catalog
 
-Twenty-six entries: the account machine interface and twenty-five selected capability records across five reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+31 entries: the account machine interface and 30 selected capability records across six reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
 Emphasis: **tools**. Sections organize browsing by task; category labels describe kinds and can overlap. Each record appears once. Read status, prerequisites, and pinned sources before dependent work.
 
@@ -12,6 +12,7 @@ Emphasis: **tools**. Sections organize browsing by task; category labels describ
   - [Scaffold Walker 0.8](#cap-alia-june-scaffold-walker)
   - [CLI Text Engine — Context Switch Autocomplete](#cap-alia-june-cli-text-engine)
   - [Slash Navigator 2.0.4 / R6](#cap-alia-june-slash-navigator)
+  - [File Atlas](#cap-alia-june-file-atlas)
 - [Image tools and adapters](#image-tools-and-adapters)
   - [Image Data Transformation Tools](#cap-alia-june-image-data-transformation-tools)
   - [Lattice Image Data Adapter](#cap-alia-june-lattice-image-data-adapter)
@@ -19,17 +20,21 @@ Emphasis: **tools**. Sections organize browsing by task; category labels describ
   - [Code-Lexigraph 0.1.0](#cap-alia-june-code-lexigraph)
   - [NLP Offline Interpreter 0.1.1rc1](#cap-alia-june-nlp-offline-interpreter)
   - [SemioTrace v0.2.4](#cap-alia-june-semiotrace)
+  - [Natural Language Front End](#cap-alia-june-natural-language-front-end)
 - [Data and evidence tools](#data-and-evidence-tools)
   - [Recovery Data Tools](#cap-alia-june-recovery-data-tools)
   - [Discovery Verification Tools](#cap-alia-june-discovery-verification-tools)
   - [Workspace Evidence Tools](#cap-alia-june-workspace-evidence-tools)
   - [Detached Representation Decoder](#cap-alia-june-workspace-evidence-tools-detached-representation-decoder)
   - [Ledger Transaction Glue](#cap-alia-june-workspace-evidence-tools-ledger-transaction-glue)
+  - [Offline Handshake Review v0.8.0](#cap-alia-june-offline-handshake-review)
 - [Tool instrumentation and composition](#tool-instrumentation-and-composition)
   - [How to Instrument a Tool](#cap-alia-june-tool-instrumentation)
   - [Governed Microserver Transmigration](#cap-alia-june-governed-microserver-transmigration)
   - [Mill Factory](#cap-alia-june-mill-factory)
   - [Production Gate research snapshot — PG-RDG-01](#cap-alia-june-production-gate-research)
+  - [ES-xOSG-0 working example](#cap-alia-june-es-xosg-0-example)
+  - [Gate build source retrieval kit](#cap-alia-june-gate-source-retrieval-kit)
 - [Research tool collections](#research-tool-collections)
   - [Tool Factory](#cap-alia-june-tool-factory)
 - [Computation and logic](#computation-and-logic)
@@ -284,6 +289,53 @@ None recorded.
 
 [Back to contents](#contents)
 
+<a name="cap-alia-june-file-atlas"></a>
+
+### File Atlas
+
+Show parsed file-command intents and separately perform bounded browser listing, text reads, filename search, and literal-text search.
+
+**Identity:** alia-june.file-atlas  
+**Name:** File Atlas  
+**Owner:** alia-june  
+**Categories:** interfaces, tools
+
+**When to use**
+
+- When reviewing a command's meaning before granting a browser read operation.
+
+**Prerequisites**
+
+- Serve the checked-in dist files on loopback; demo needs no personal folder or lexical data.
+- Selecting a local folder grants browser read access; use disposable inputs initially.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/file-atlas/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/file-atlas)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/file-atlas/README.md)
+
+**Related capabilities**
+
+- [Natural Language Front End](#cap-alia-june-natural-language-front-end) — alia-june.natural-language-front-end
+
+**Status and limits**
+
+- Source-stated status: Read-only browser prototype with deterministic demo and parser fixtures.
+- Availability: No upload, file-write, shell, subprocess, or LLM provider. Bounds and skipped-file reports constrain absence claims. Fixture checks do not certify every browser or filesystem.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
+
+[Back to contents](#contents)
+
 ## Image tools and adapters
 
 <a name="cap-alia-june-image-data-transformation-tools"></a>
@@ -520,6 +572,56 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 7eb73a2b158fdcd95567de6b906617e453d0f261
 - Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-natural-language-front-end"></a>
+
+### Natural Language Front End
+
+Parse controlled English, expose ambiguity, and dispatch registered bounded read-only file commands through a separate planning option.
+
+**Identity:** alia-june.natural-language-front-end  
+**Name:** Natural Language Front End  
+**Owner:** alia-june  
+**Categories:** tools, interfaces, adapters
+
+**When to use**
+
+- When inspecting explicit English-command intents, grammar alternatives, or registered local file operations.
+
+**Prerequisites**
+
+- Python 3.10+ for the basic slice.
+- Optional WordNet requires separately installed pinned dependencies and permitted local data.
+- Use a selected trusted workspace root; inspect --plan output before dispatch when appropriate.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/natural-language-front-end/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/natural-language-front-end)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/natural-language-front-end/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/natural-language-front-end/OMNI_FRONTEND.md)
+- Evidence 3: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/nlp-development-suite/projects/natural-language-front-end/ONLINE_MINING_FULL_PROMPT_2026-09-16.md)
+
+**Related capabilities**
+
+- [File Atlas](#cap-alia-june-file-atlas) — alia-june.file-atlas
+
+**Status and limits**
+
+- Source-stated status: Working controlled-language slice; omni-intent/0.4 remains a generated interface proposal.
+- Availability: Does not translate arbitrary English into commands or call a shell/subprocess. Collisions remain unexecuted alternatives. Hostile concurrent filesystem mutation is outside its isolation claim. Historical prompt mining and sister-machine handoffs are separate partial research, not adopted rules.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
 
 [Back to contents](#contents)
 
@@ -766,6 +868,54 @@ Wrap modeled obligation-ledger operations in guarded scratch SQLite transaction 
 
 [Back to contents](#contents)
 
+<a name="cap-alia-june-offline-handshake-review"></a>
+
+### Offline Handshake Review v0.8.0
+
+Inspect offline handshake, pin, detached-signature, ZIP-guard, and advisory replay-consistency experiments.
+
+**Identity:** alia-june.offline-handshake-review  
+**Name:** Offline Handshake Review v0.8.0  
+**Owner:** alia-june  
+**Categories:** tools, adapters, reference_resources
+
+**When to use**
+
+- When reviewing supplied synthetic handshake evidence against separately accepted inputs.
+
+**Prerequisites**
+
+- Python 3.10+ and the package's declared dependencies.
+- Inspect the published v0.8.0 source kit; later local candidates are not downloadable implementations here.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/offline-handshake-review/README.md)
+
+**Source**
+
+- Repository: alia-june/ready-made-tools
+- Revision: 1b8bee004216936fcadf46d73245b34ca99fad1e
+- Location: [Pinned source location](https://github.com/alia-june/ready-made-tools/tree/1b8bee004216936fcadf46d73245b34ca99fad1e/offline-handshake-review)
+- Evidence 1: [Source document](https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/offline-handshake-review/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/ready-made-tools/blob/1b8bee004216936fcadf46d73245b34ca99fad1e/offline-handshake-review/PUBLIC_VERIFICATION.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.8.0 published source kit; v0.9.0 and v0.10.0 implementation candidates not uploaded.
+- Availability: No live authentication, trusted identity, key custody, rollback-resistant authority, or execution permission. SQLite replay records are advisory. Historical local test counts do not establish independent certification or qualify unuploaded versions.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 1b8bee004216936fcadf46d73245b34ca99fad1e
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
+
+[Back to contents](#contents)
+
 ## Tool instrumentation and composition
 
 <a name="cap-alia-june-tool-instrumentation"></a>
@@ -959,6 +1109,102 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 7eb73a2b158fdcd95567de6b906617e453d0f261
 - Scope: Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-es-xosg-0-example"></a>
+
+### ES-xOSG-0 working example
+
+Classify explicit creation, verification, or gate-controller receipt facts into bounded human-facing states.
+
+**Identity:** alia-june.es-xosg-0-example  
+**Name:** ES-xOSG-0 working example  
+**Owner:** alia-june  
+**Categories:** tools, adapters, reference_resources
+
+**When to use**
+
+- When studying deterministic receipt classification separately from tool invocation and human acceptance.
+
+**Prerequisites**
+
+- Python standard library.
+- Supply a supported explicit receipt envelope for one of the three mapped Mill-controller kinds.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/es-xosg-0/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/es-xosg-0)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/es-xosg-0/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/es-xosg-0/VALIDATION.md)
+
+**Related capabilities**
+
+- [How to Instrument a Tool](#cap-alia-june-tool-instrumentation) — alia-june.tool-instrumentation
+- [Mill Factory](#cap-alia-june-mill-factory) — alia-june.mill-factory
+
+**Status and limits**
+
+- Source-stated status: Non-executing Instrumentation working example with synthetic fixture validation.
+- Availability: Known-valid fixtures return AWAIT_HUMAN_REVIEW, not acceptance or authority. Does not invoke controllers, write Mill state, retry, schedule, or recover. Not a canonical developmental xOSG-0 stage.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-gate-source-retrieval-kit"></a>
+
+### Gate build source retrieval kit
+
+Retrieve 26 pinned PG-RDG-01 research input files and create an integrity-checked source bundle and retrieval receipt.
+
+**Identity:** alia-june.gate-source-retrieval-kit  
+**Name:** Gate build source retrieval kit  
+**Owner:** alia-june  
+**Categories:** tools, flows
+
+**When to use**
+
+- When acquiring the explicitly pinned research inputs rather than building an operational gate.
+
+**Prerequisites**
+
+- Python 3.9+ standard library and access to raw.githubusercontent.com.
+- Extract the linked kit and choose a non-existing output destination.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/build-inputs/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-Orchestration
+- Revision: 7eb73a2b158fdcd95567de6b906617e453d0f261
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-Orchestration/tree/7eb73a2b158fdcd95567de6b906617e453d0f261/build-inputs)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/build-inputs/README.md)
+
+**Related capabilities**
+
+- [Production Gate research snapshot — PG-RDG-01](#cap-alia-june-production-gate-research) — alia-june.production-gate-research
+
+**Status and limits**
+
+- Source-stated status: Supplementary research retrieval utility; local fixture validation reported.
+- Availability: End-to-end remote retrieval was not performed during preparation. Refuses overwrites and does not execute downloads. No independent security/licensing assurance, runtime correspondence, Production Gate clearance, or Alpha-Lock clearance.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 7eb73a2b158fdcd95567de6b906617e453d0f261
+- Scope: Source instructions and supporting reports checked at pinned revisions; public repository visibility and overlap with existing records reviewed. Historical validation is source-reported. No installations, skill activation, program execution, live retrieval, database creation, or runtime tests performed in this catalog review.
 
 [Back to contents](#contents)
 
