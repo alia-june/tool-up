@@ -4,7 +4,7 @@
   "repository": "alia-june/tool-up",
   "emphasis": "tools",
   "description": "Account-specific capability catalog emphasizing tools, with room for other capabilities.",
-  "coverage": "Twenty-one entries: the account machine interface and twenty selected capability records across four reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
+  "coverage": "Twenty-six entries: the account machine interface and twenty-five selected capability records across five reviewed batches. Collection, component, and source/package entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.",
   "category_definitions": {
     "tools": "Programs or utilities that perform tasks.",
     "skills": "Task guidance packaged for an agent.",
@@ -829,6 +829,194 @@
         "date": "2026-12-06",
         "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
         "scope": "Source instructions and relevant reports reviewed at pinned revisions; public repository visibility checked. Historical validation is source-reported. No installation, execution, live Windows collection, settings change, or runtime qualification performed for this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.cli-text-engine",
+      "name": "CLI Text Engine — Context Switch Autocomplete",
+      "owner": "alia-june",
+      "categories": [
+        "interfaces",
+        "tools"
+      ],
+      "purpose": "Provide a command-oriented browser rich-text editor with context autocomplete, history navigation, diagnostics, and optional local server controls.",
+      "when_to_use": [
+        "When authoring text through a command-oriented interface without shell execution."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/cli-text-engine",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/cli-text-engine/README.md",
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/cli-text-engine/docs/HARDENING_REVIEW.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/cli-text-engine/README.md",
+      "prerequisites": [
+        "Serve through a local static server because the UI uses ES modules.",
+        "The included optional server-control launcher uses Python standard library."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Standalone editor and optional local server-control surface.",
+        "availability": "No shell commands are executed. Recorded core and HTTP tests passed; browser regression was blocked by environment policy, leaving browser geometry, native selection, and autocomplete rendering unverified. Local control headers are not authentication against local malware.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.slash-navigator",
+      "name": "Slash Navigator 2.0.4 / R6",
+      "owner": "alia-june",
+      "categories": [
+        "interfaces",
+        "tools"
+      ],
+      "purpose": "Navigate directory hierarchies through a keyboard-driven terminal interface with tentative state and synchronized commitment records.",
+      "when_to_use": [
+        "When inspecting local directories or studying the bounded navigation transaction model."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/slash-navigator",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/slash-navigator/README.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/slash-navigator/README.md",
+      "prerequisites": [
+        "Python 3 with curses, sqlite3, and POSIX directory-descriptor operations on a suitable Linux host.",
+        "Persistent history is opt-in and should use trusted storage outside the navigated tree."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "2.0.4 R6 Linux-tested research preview.",
+        "availability": "Native Windows is unsupported; macOS is unverified. Does not change the launching shell directory. Persistent journals write private path metadata. Runtime witness authority and external history anchoring remain open; no filesystem recovery or production certification.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.etabit-schema",
+      "name": "Etabit Schema",
+      "owner": "alia-june",
+      "categories": [
+        "reference_resources",
+        "templates"
+      ],
+      "purpose": "Describe draft multi-drive referential construction with separate representation, interpretation, metadata, and authority roles.",
+      "when_to_use": [
+        "When inspecting descriptor examples, graph requirements, or research qualification boundaries."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/etabit-schema",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/etabit-schema/README.md",
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/etabit-schema/docs/V0_2_AUDIT_RECONCILIATION.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/etabit-schema/README.md",
+      "prerequisites": [
+        "Read the decision ledger and v0.2 audit reconciliation before proposing descriptor changes.",
+        "Pin the source revision; the schema's moving main-branch identifier is not immutable."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Research descriptors v0.1 and v0.2; DRAFT_NOT_ADMITTED.",
+        "availability": "Shape and graph checks do not implement storage, Cypher authority, metadata isolation, cryptography, or recovery. No working Etabit drive or operational authority controller is established.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.sf-amorph-data-drive",
+      "name": "sf-Edabit / sf-AmorphDataDrive",
+      "owner": "alia-june",
+      "categories": [
+        "reference_resources"
+      ],
+      "purpose": "Index the locked v0.3 raw-substrate baseline, locked sf-UUID member-identity contract, and unresolved successor direction.",
+      "when_to_use": [
+        "When reviewing raw-substrate architecture or member-identity requirements without assuming a storage runtime."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-prototype",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "url": "https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/sf-amorph-data-drive",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/sf-amorph-data-drive/README.md",
+          "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/sf-amorph-data-drive/docs/SOURCE_BOUNDARY.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/sf-amorph-data-drive/README.md",
+      "prerequisites": [
+        "Read locked v0.3 and the locked sf-UUID v0.1 contract before proposing changes.",
+        "Keep current direction and candidate Etabit relationships separate from accepted baseline requirements."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "Non-production architecture reference; locked baseline and open successor direction.",
+        "availability": "D0 remains raw, flat, ordered, and enumerated; identity and metadata stay outside it. No formatted disk, physical layout, registry runtime, recovery proof, or admitted Etabit integration is established.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "0e76a71299c488998e2caead90da0a1f51c5cca5",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
+      }
+    },
+    {
+      "id": "alia-june.production-gate-research",
+      "name": "Production Gate research snapshot — PG-RDG-01",
+      "owner": "alia-june",
+      "categories": [
+        "reference_resources",
+        "flows"
+      ],
+      "purpose": "Index orchestration-control research synthesis, decisions, proof obligations, UNKNOWNs, and preserved experiments.",
+      "when_to_use": [
+        "When studying the research constraints and evidence gaps of proposed interlocking controls."
+      ],
+      "source": {
+        "repository": "alia-june/xOSG-Orchestration",
+        "revision": "7eb73a2b158fdcd95567de6b906617e453d0f261",
+        "url": "https://github.com/alia-june/xOSG-Orchestration/tree/7eb73a2b158fdcd95567de6b906617e453d0f261/production%20gate",
+        "evidence": [
+          "https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/production%20gate/README.md",
+          "https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/production%20gate/PUBLICATION_REVIEW.md"
+        ]
+      },
+      "usage_entry_point": "https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/production%20gate/README.md",
+      "prerequisites": [
+        "Follow the source reading order through synthesis, decisions, proof register, research index, and publication review.",
+        "Keep historical preparation documents distinct from subsequent public availability."
+      ],
+      "related_capabilities": [],
+      "status": {
+        "source_stated": "PG-RDG-01 published research snapshot; not an operational production gate.",
+        "availability": "Eleven proof obligations and fourteen UNKNOWNs remain open. Publication does not establish instrumentation, adoption, external authority, or production clearance. No license selection is supplied by the historical publication candidate.",
+        "runtime_validation": "not_performed"
+      },
+      "verification": {
+        "date": "2026-12-06",
+        "revision": "7eb73a2b158fdcd95567de6b906617e453d0f261",
+        "scope": "Source instructions, supporting status/review documents, and pinned references checked; repository visibility observed public. Historical validation is source-reported. No software installed, applications run, shaders compiled, or capability runtime validation performed in this catalog review."
       }
     }
   ]
