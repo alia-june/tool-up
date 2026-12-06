@@ -1,6 +1,6 @@
 # alia-june capability catalog
 
-Eleven entries: the account machine interface and ten selected capability records across two reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
+Sixteen entries: the account machine interface and fifteen selected capability records across three reviewed batches. Collection and component entries can overlap; this is not a count of distinct implementations or a complete account inventory. Incoming sources and automated intake remain deferred.
 
 Emphasis: **tools**. Sections organize browsing by task; the category labels on each record describe its kinds and can overlap. Each record appears once. Read its status, prerequisites, and pinned source before dependent work.
 
@@ -8,18 +8,24 @@ Emphasis: **tools**. Sections organize browsing by task; the category labels on 
 
 - [Orientation and interfaces](#orientation-and-interfaces)
   - [This Repository Machine Interface](#cap-alia-june-this-repository-machine-interface)
+  - [Universal Program Wrapper 0.1.1](#cap-alia-june-universal-program-wrapper)
+  - [Scaffold Walker 0.8](#cap-alia-june-scaffold-walker)
 - [Image tools and adapters](#image-tools-and-adapters)
   - [Image Data Transformation Tools](#cap-alia-june-image-data-transformation-tools)
   - [Lattice Image Data Adapter](#cap-alia-june-lattice-image-data-adapter)
 - [Text and code tools](#text-and-code-tools)
   - [Code-Lexigraph 0.1.0](#cap-alia-june-code-lexigraph)
   - [NLP Offline Interpreter 0.1.1rc1](#cap-alia-june-nlp-offline-interpreter)
+  - [SemioTrace v0.2.4](#cap-alia-june-semiotrace)
 - [Data and evidence tools](#data-and-evidence-tools)
   - [Recovery Data Tools](#cap-alia-june-recovery-data-tools)
   - [Discovery Verification Tools](#cap-alia-june-discovery-verification-tools)
   - [Workspace Evidence Tools](#cap-alia-june-workspace-evidence-tools)
   - [Detached Representation Decoder](#cap-alia-june-workspace-evidence-tools-detached-representation-decoder)
   - [Ledger Transaction Glue](#cap-alia-june-workspace-evidence-tools-ledger-transaction-glue)
+- [Tool instrumentation and composition](#tool-instrumentation-and-composition)
+  - [How to Instrument a Tool](#cap-alia-june-tool-instrumentation)
+  - [Governed Microserver Transmigration](#cap-alia-june-governed-microserver-transmigration)
 - [Research tool collections](#research-tool-collections)
   - [Tool Factory](#cap-alia-june-tool-factory)
 - [Category definitions](#category-definitions)
@@ -71,6 +77,102 @@ None recorded.
 - Date: 2026-12-06
 - Revision: c0a234fb76787670f621360549dba66c606bcbe1
 - Scope: Source README and compact AI landing record reviewed; source links checked. No runtime admission or execution tested.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-universal-program-wrapper"></a>
+
+### Universal Program Wrapper 0.1.1
+
+Expose explicitly declared program operations through JSON discovery, input checks, configured adapter invocation, and structured outcomes.
+
+**Identity:** alia-june.universal-program-wrapper  
+**Name:** Universal Program Wrapper 0.1.1  
+**Owner:** alia-june  
+**Categories:** interfaces, adapters, tools
+
+**When to use**
+
+- When a caller needs a common JSON boundary around a reviewed CLI program or registered native handler.
+
+**Prerequisites**
+
+- Python 3.11+ standard library.
+- For legacy dispatch, configure the exact host-valid executable path and separately inspect and authorize the program.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/PUBLICATION_NOTES.md)
+- Evidence 3: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/universal-program-wrapper/REPAIR_VALIDATION.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Standalone 0.1.1 reference kit; protocol upw/0.1.
+- Availability: The repair report records 34 synthetic tests passing on Windows/CPython 3.14.3. No descendant-process containment, native-handler timeout/memory containment, or enforcement of declared side effects. Publication does not grant execution authority.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-scaffold-walker"></a>
+
+### Scaffold Walker 0.8
+
+Edit and navigate a hierarchy with live Markdown projection and JSON import/export.
+
+**Identity:** alia-june.scaffold-walker  
+**Name:** Scaffold Walker 0.8  
+**Owner:** alia-june  
+**Categories:** interfaces, tools
+
+**When to use**
+
+- When authoring a scaffold as editable text branches and leaves.
+
+**Prerequisites**
+
+- Download the versioned HTML and open it in a modern desktop browser.
+- Export JSON before moving the file, switching browsers, or clearing browser storage.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/scaffold-walker/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/scaffold-walker)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Naked%20Shell/interfaces/scaffold-walker/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: 0.8 standalone browser authoring prototype.
+- Availability: No installation, build, server, or external library is required. Not a shell interpreter or execution adapter. Browser-local autosave and session undo are not a durable revision history.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
 
 [Back to contents](#contents)
 
@@ -263,6 +365,53 @@ None recorded.
 - Date: 2026-12-06
 - Revision: 1b8bee004216936fcadf46d73245b34ca99fad1e
 - Scope: Documentation and source-reference verification only: package README reviewed and matched to the pinned revision. Historical test claims are source-reported; no packages installed or programs executed in this review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-semiotrace"></a>
+
+### SemioTrace v0.2.4
+
+Construct candidate interpretations of structured synthetic text while retaining provenance, alternatives, uncertainty, and optional post-interpretation lexical evidence.
+
+**Identity:** alia-june.semiotrace  
+**Name:** SemioTrace v0.2.4  
+**Owner:** alia-june  
+**Categories:** tools, adapters, reference_resources
+
+**When to use**
+
+- When inspecting bounded interpretation traces or caller-supplied lexical evidence without selecting meaning or dispatching action.
+
+**Prerequisites**
+
+- Python 3.10+ standard library.
+- Supply structured synthetic bearers; lexical envelopes are optional and applied after base interpretation.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/semiotrace/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-Orchestration
+- Revision: 7eb73a2b158fdcd95567de6b906617e453d0f261
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-Orchestration/tree/7eb73a2b158fdcd95567de6b906617e453d0f261/semiotrace)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-Orchestration/blob/7eb73a2b158fdcd95567de6b906617e453d0f261/semiotrace/README.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.2.4 research prototype with optional lexical-evidence adapter.
+- Availability: No OCR, live lexical lookup, general document understanding, meaning selection, or execution authority. Twelve NFX diagnostic fixtures remain expected failures of the minimal interpreter; inherited green fixtures and lexical integration have separate scopes.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 7eb73a2b158fdcd95567de6b906617e453d0f261
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
 
 [Back to contents](#contents)
 
@@ -506,6 +655,106 @@ Wrap modeled obligation-ledger operations in guarded scratch SQLite transaction 
 - Date: 2026-12-06
 - Revision: 1b8bee004216936fcadf46d73245b34ca99fad1e
 - Scope: Source documentation reviewed and matched to the pinned revision; references checked. Historical validation is source-reported. No installations, runtime tests, acquisition, or database creation performed in this review.
+
+[Back to contents](#contents)
+
+## Tool instrumentation and composition
+
+<a name="cap-alia-june-tool-instrumentation"></a>
+
+### How to Instrument a Tool
+
+Inspect one actual tool and design narrowly fitted deterministic support for a named operational burden.
+
+**Identity:** alia-june.tool-instrumentation  
+**Name:** How to Instrument a Tool  
+**Owner:** alia-june  
+**Categories:** flows, reference_resources
+
+**When to use**
+
+- When considering tool-specific instrumentation with visible authority, effects, evidence, and failure boundaries.
+
+**Prerequisites**
+
+- Read the linked living tooling workspace guide before choosing a tool.
+- Inspect the selected tool's source, interface, tests, schemas, and governing reports before design.
+- Propose and obtain approval for the smallest fitted controller before implementation.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/Instrumentation/WORKSPACE_HOW_TO.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: Published tool-by-tool method with three Mill-controller worked examples.
+- Availability: Not a generic controller recipe or universal orchestrator. Examples cover creation, verification, and gate recording only; each later tool needs its own scope and validation.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
+
+[Back to contents](#contents)
+
+<a name="cap-alia-june-governed-microserver-transmigration"></a>
+
+### Governed Microserver Transmigration
+
+Validate explicitly declared microserver and glue manifests through schema, graph, candidate policy preflight, and a separate-code semantic cross-check.
+
+**Identity:** alia-june.governed-microserver-transmigration  
+**Name:** Governed Microserver Transmigration  
+**Owner:** alia-june  
+**Categories:** tools, interfaces, reference_resources
+
+**When to use**
+
+- When reviewing bounded service/glue declarations as research candidates.
+
+**Prerequisites**
+
+- Python 3.10+ and jsonschema.
+- Governed Linux execution requires the documented x86-64 namespace facilities and permissions.
+- Windows native candidate evaluation requires separately configured isolated test resources and host verification.
+
+**Start here:** [Source usage entry point](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration/README.md)
+
+**Source**
+
+- Repository: alia-june/xOSG-prototype
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Location: [Pinned source location](https://github.com/alia-june/xOSG-prototype/tree/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration)
+- Evidence 1: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration/README.md)
+- Evidence 2: [Source document](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/governed-microserver-transmigration/docs/VERIFICATION.md)
+
+**Related capabilities**
+
+None recorded.
+
+**Status and limits**
+
+- Source-stated status: v0.5 source baseline; candidate-only validation, NOT_ADMITTED.
+- Availability: Public source is present in xOSG-prototype, while package documents retain pre-publication wording and runtime NOT_PUBLISHED labels. Public availability does not change candidate disposition. No native Windows containment evidence, automatic arbitrary-code transmigration, cryptographic IPC authentication, or deployment authority.
+- Runtime validation: not_performed
+
+**Verification**
+
+- Date: 2026-12-06
+- Revision: 0e76a71299c488998e2caead90da0a1f51c5cca5
+- Scope: Source documents and pinned references reviewed; repository visibility checked. Historical test results are source-reported. No installation, program execution, dataset acquisition, or runtime validation performed in this catalog review.
 
 [Back to contents](#contents)
 
