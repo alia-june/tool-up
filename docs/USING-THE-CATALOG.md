@@ -26,7 +26,7 @@ For the machine-interface entry, an AI starts at the compact landing record. Tha
 
 ## Help with a task
 
-A useful response names the matching capability, explains why it fits, cites its source and revision, states prerequisites and status, and gives the next source-supported steps. If no entry fits, report that the current catalog has no verified match and ask for the missing requirement or an approved discovery scope. The catalog contains eleven selected records and is not a complete account inventory.
+A useful response names the matching capability, explains why it fits, cites its source and revision, states prerequisites and status, and gives the next source-supported steps. If no entry fits, report that the current catalog has no verified match and ask for the missing requirement or an approved discovery scope. The catalog contains a bounded selection of capability records and is not a complete account inventory.
 
 ## Tools, flows, plugins, and adapters
 
