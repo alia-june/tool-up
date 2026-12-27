@@ -1,3 +1,5 @@
+# Computational Tool and Capability Discovery Catalog
+
 # tool-up — alia-june
 
 Find a capability, understand whether it fits your task, and follow its source instructions.
